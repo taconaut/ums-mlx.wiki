@@ -45,4 +45,9 @@ Credentials have to be set in order to deploy artifacts to [Sonatype](https://os
 It is not required to sign files when deploying them to Sonatype, but it is, when they are being released. This is being done when setting '-Dgpg.passphrase=pass_phrase'. Previously, a key has to be generated and made available.
 
 1. Download the gpg key manager ([Gpg4Win](http://www.gpg4win.org/), [OSX GPGTools](http://www.gpgtools.org/installer/index.html))
-1. Generate a key and upload the public key to one of those sites (TODO: add links)  
+1. Generate a key and upload the public key to one of those sites (TODO: add links)
+
+## Reset HEAD of branch to HEAD of UMS
+
+    git fetch ums
+    git reset --hard ums/master
