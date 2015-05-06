@@ -59,7 +59,7 @@ It is not required to sign files when deploying them to Sonatype, but it is, whe
 * Replace jdbc driver for 'h2 embedded' in DbVisualizer (tools/driver manager)
 
 Create a new connection in DbVisualizer using following configuration:
-Database driver='h2 embedded'
-URL='jdbc:h2:C:\ProgramData\ums-mlx\db/ums-mlx'
-User='sa'
-Pwd=''
+* Database driver='h2 embedded'
+* URL='jdbc:h2:C:\ProgramData\ums-mlx\db/ums-mlx'
+* User='sa'
+* Pwd=''
