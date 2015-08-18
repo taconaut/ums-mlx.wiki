@@ -10,3 +10,5 @@ Its functionality includes:
 - Import video properties from [imdb](http://www.imdb.com), [tmdb](http://www.themoviedb.org) and [thetvdb](http://thetvdb.com) (extensible through a plugin system)
 - Show files either as single files or with more information in a folder (similar to the transcode folder included in UMS)
 - Track the files you've played
+
+![main view](http://i.imgur.com/S5sDIM1.png)
