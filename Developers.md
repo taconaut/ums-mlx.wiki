@@ -10,6 +10,13 @@ This page is ment to keep some commonly used commands by project members to be c
 ## Package
     Linux: mvn -P linux -P osx package
 
+## Reset branch to head of ums master
+Select the branch you want to reset to the head of ums and perform following:
+
+    git fetch ums
+    git reset --hard ums/master
+    git push --force origin <branch_name> 
+
 ## Merge UniversalMediaServer master into ums-mlx
 ### Configure the remote once
     git remote add ums git://github.com/UniversalMediaServer/UniversalMediaServer.git
