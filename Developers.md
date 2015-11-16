@@ -3,8 +3,7 @@ This page is ment to keep some commonly used commands by project members to be c
 ## Create a new local copy of the master
     git clone git@github.com:taconaut/ums-mlx.git
     cd ums-mlx
-    mvn com.savage7.maven.plugins:maven-external-dependency-plugin:resolve-external
-    mvn com.savage7.maven.plugins:maven-external-dependency-plugin:install-external
+    mvn external:install
     mvn package
 
 ## Package
