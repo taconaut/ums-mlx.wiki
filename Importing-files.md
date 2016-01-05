@@ -1,0 +1,5 @@
+Importing the files you will be watching with ums-mlx is the first step you'll have to do.
+
+When importing videos, the properties of the video like height and width, file size etc. will always be imported (NOTE: You can specify if mediainfo  or ffmegshould be used by setting mediainfo=true/false in the renderer configuration FileParsingRenderer.conf).
+
+Additional information like the movie title, genres etc. can be imported using plugins. Configure what fields will be imported by which plugin by enabling plugin import. (NOTE: Most plugins like imdb and tmdb use the file name to retrieve this information. As file names aren't always properly formatted, you can create a file called filename_replace_expressions.txt which has to be loacated in the provile directory. It has to contain a pair number of lines; when cleaning up the file name, the first line is bieng used as a regualr expression to make a match, the second line contains what what will be replaced when a match is being found. E.g. if your files are name 'movie_name (movie_year)', to use movie_name, line1='\([0-9]*\)$', line2=''). 
